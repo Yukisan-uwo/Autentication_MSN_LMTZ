@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores de marca Microsoft, usados en el botón de login (ver Microsoft brand guidelines) -->
+    <color name="microsoft_dark">#2F2F2F</color>
+    <color name="microsoft_gray_border">#8C8C8C</color>
+    <color name="login_background">#F5F5F5</color>
+    <color name="text_secondary">#616161</color>
+</resources>

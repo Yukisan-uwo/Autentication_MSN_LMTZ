@@ -1,0 +1,20 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Contiene el API key del proyecto Firebase. No es tan sensible como el Client Secret de Azure
+# (que nunca vive en el código, solo en Firebase Console), pero cada quien debe generar el suyo
+# desde su propio proyecto Firebase — ver README para los pasos.
+/app/google-services.json

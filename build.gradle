@@ -1,0 +1,7 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+plugins {
+    alias(libs.plugins.android.application) apply false
+    // Plugin de Gradle que lee google-services.json y genera, en tiempo de compilación,
+    // los recursos/constantes que el SDK de Firebase necesita (API keys, project ID, etc.)
+    alias(libs.plugins.google.services) apply false
+}
